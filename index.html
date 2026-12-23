@@ -2,47 +2,39 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE PERFUME SHOP AL JURF</title>
 <style>
-body {
-  margin:0;
-  height:100vh;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  font-family: Arial, sans-serif;
-  color: white;
-  text-align:center;
-}
-h1 { font-size: 36px; margin:0; }
-.dragon {
-  font-size: 160px;
-  display: inline-block;
-  animation: bounce 1s infinite alternate;
-  transition: transform 0.3s;
-}
-.dragon.big { font-size: 220px; }
-@keyframes bounce {
-  from { transform: translateY(0); }
-  to { transform: translateY(-30px); }
-}
-button {
-  font-size: 20px;
-  padding: 12px 28px;
-  border: none;
-  border-radius: 30px;
-  background: white;
-  color: #764ba2;
-  font-weight: bold;
-}
+body { background:#2b1055; color:white; text-align:center; font-family:Arial; padding:20px; }
+.produk { background:white; color:#2b1055; border-radius:15px; padding:15px; margin:15px auto; max-width:300px; }
+.produk img { border-radius:10px; }
+button { background:#a855f7; color:white; border:none; padding:12px 25px; border-radius:25px; font-size:16px; }
 </style>
 </head>
 <body>
 
-<h1>my purple dragon!</h1>
-<div class="dragon" id="dragon">🐉</div>
-<button onclick="document.getElementById('dragon').classList.toggle('big')">Klik Aku</button>
+<h1>✨ THE PERFUME SHOP ✨</h1>
+<p>AL JURF</p>
+<p>Bunga & Perfume</p>
+
+<div class="produk">
+<img src="20261122_174827.jpg" width="100%">
+<h2>Produk 1</h2>
+<p>AED 50</p>
+</div>
+
+<div class="produk">
+<img src="20261210_205135.jpg" width="100%">
+<h2>Produk 2</h2>
+<p>AED 50</p>
+</div>
+
+<div class="produk">
+<img src="20261211_200646.jpg" width="100%">
+<h2>Produk 3</h2>
+<p>AED 50</p>
+</div>
+
+<button>Pesan Sekarang</button>
 
 </body>
 </html>
