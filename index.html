@@ -1,14 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  body {
-    background: linear-gradient(135deg, #667eea, #764ba2);
-    color: white;
-    font-family: Arial, sans-serif;
-    text-align: center;
-    padding-top: 100px;
-  }
-  h1 {
-    font-size: 40px;
-  }
-  </style>
-  <h1>hello its my first website!</h1> <p>im learning code from phone</p> <p>Pray that it goes smoothly </
-<div style="font-size:160px;">🐉</div>
+body {
+  margin:0;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align:center;
+}
+h1 {
+  font-size: 32px;
+  padding: 0 20px;
+}
+.dragon {
+  font-size: 160px;
+  display: inline-block;
+  animation: bounce 1s infinite alternate;
+}
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-30px); }
+}
+</style>
+</head>
+<body>
+
+<h1>my purple dragon!</h1>
+<div class="dragon">🐉</div>
+
+</body>
+</html>
